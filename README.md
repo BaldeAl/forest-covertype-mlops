@@ -1,7 +1,6 @@
 # Forest Covertype — projet MLOps
 
 **Cours MLOps | MSc Data Management & AI for Business — INSEEC**
-Équipe X : Prénom Nom · Prénom Nom · Prénom Nom · Prénom Nom
 
 > Version de départ du README. Elle sera complétée au fil du projet (résultats, captures, commandes vérifiées).
 

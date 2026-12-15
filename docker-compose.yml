@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    image: covertype-api:latest
+    container_name: covertype-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./mlruns:/app/mlruns     # modele reentraine pris en compte sans rebuild (redemarrer le conteneur)
+      - ./reports:/app/reports   # rapports Evidently + log des predictions recuperes en local
+    environment:
+      - MLFLOW_ALLOW_FILE_STORE=true
+      - MLRUNS_DIR=/app/mlruns
+      - MODEL_NAME=ForestCoverModel
+      - MODEL_ALIAS=production
+    restart: unless-stopped

@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 test_api.py - Tests automatiques de l'API
 Pour cela il faut lancer depuis la racine : pytest -v

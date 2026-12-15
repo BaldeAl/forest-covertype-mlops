@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 drift.py - Detection de derive avec Evidently
 =============================================

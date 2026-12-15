@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 schemas.py - Contrat de l'API et passage 12 champs -> 54 colonnes
 =================================================================
@@ -39,7 +38,7 @@ CLASS_LABELS = {
 WILDERNESS_NAMES = {1: "Rawah", 2: "Neota", 3: "Comanche Peak", 4: "Cache la Poudre"}
 
 
-# TODO 1 : schema d'entree (bornes un peu plus larges que les valeurs du dataset)
+# Le Schema d'entree (bornes un peu plus larges que les valeurs du dataset)
 class CoverFeatures(BaseModel):
     Elevation: float = Field(..., ge=1500, le=4500, description="Altitude (m)")
     Aspect: float = Field(..., ge=0, le=360, description="Orientation (degres, boussole)")

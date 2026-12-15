@@ -1,0 +1,40 @@
+# ============================================================
+# dvc.yaml - pipeline DVC : prepare → train
+# Lancer : dvc repro   (il ne relance que ce qui a changé)
+# Voir le graphe : dvc dag
+# ============================================================
+
+stages:
+
+  prepare:
+    cmd: python src/prepare.py
+    deps:
+      - src/prepare.py
+    params:
+      - data.sample_size
+      - data.test_size
+      - data.random_state
+    outs:
+      - data/raw/covtype.csv
+      - data/processed/X_train.csv
+      - data/processed/X_test.csv
+      - data/processed/y_train.csv
+      - data/processed/y_test.csv
+
+  train:
+    cmd: python src/train.py
+    deps:
+      - src/train.py
+      - data/processed/X_train.csv
+      - data/processed/X_test.csv
+      - data/processed/y_train.csv
+      - data/processed/y_test.csv
+    params:
+      - logistic_regression
+      - random_forest
+      - hist_gradient_boosting
+      - selection
+      - registry
+    metrics:
+      - metrics/scores.json:
+          cache: false        # versionné par Git, comparé avec dvc metrics diff

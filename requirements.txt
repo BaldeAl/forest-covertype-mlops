@@ -11,3 +11,5 @@ evidently==0.7.23
 httpx==0.28.1
 pytest>=8.0
 seaborn==0.13.2
+dvc==3.67.1
+matplotlib==3.11.2

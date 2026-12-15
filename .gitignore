@@ -10,7 +10,7 @@ reports/predictions.csv
 # Données : gérées par DVC (seuls les .dvc / dvc.lock vont dans Git)
 /data/raw/covtype.csv
 /data/processed/
-data/plots/
+#data/plots/
 
 # MLflow : runs et modèles (trop lourds pour Git)
 mlruns/

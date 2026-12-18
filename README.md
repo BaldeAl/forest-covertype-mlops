@@ -170,7 +170,20 @@ Jeu de test : **20 000** parcelles (20 % d'un échantillon stratifié de 100 000
 - **L'écart entre accuracy (≈ 85 %) et F1 macro (≈ 77 %)** montre que les classes rares restent les plus difficiles à prédire.
 - L'écart entre les deux modèles d'arbres reste faible (0,6 point de F1 macro). HistGradientBoosting a aussi l'avantage de produire un modèle plus léger qu'une forêt de 100 arbres profonds, ce qui compte pour l'image Docker.
 
-![Matrice de confusion du meilleur modèle](docs/images/confusion_matrix_best.png)
+
+**Écart entre entraînement et test** (métriques `train_*` loggées dans MLflow) :
+
+| Modèle | Accuracy train | Accuracy test | F1 macro train | F1 macro test |
+|--------|----------------|---------------|----------------|---------------|
+| Régression logistique | 72,3 % | 72,0 % | 53,5 % | 53,7 % |
+| Random Forest | 91,8 % | 85,9 % | 88,5 % | 76,8 % |
+| HistGradientBoosting | 87,8 % | 84,8 % | 89,1 % | 77,4 % |
+
+- La régression logistique n'a aucun écart : elle sous-apprend.
+- Les modèles d'arbres surapprennent modérément (environ 12 points de F1 macro), surtout sur les classes rares.
+- La sélection reste faite sur le score test.
+
+
 
 ### Registry
 
@@ -208,7 +221,7 @@ POST /predict
 }
 ```
 
-**Réponse** *(à remplacer par une vraie réponse de notre API)*
+**Réponse**
 
 ```json
 {
@@ -225,7 +238,7 @@ POST /predict
     "6": 0.0002,
     "7": 0.0003
   },
-  "model_version": "1"
+  "model_version": "2"
 }
 ```
 

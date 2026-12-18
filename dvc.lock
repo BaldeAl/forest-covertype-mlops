@@ -54,8 +54,8 @@ stages:
       size: 240012
     - path: src/train.py
       hash: md5
-      md5: 2da62ce345695b8cca770838a392ade5
-      size: 6630
+      md5: 91d3b98a05a9f37f80d18b199271485d
+      size: 6856
     params:
       params.yaml:
         hist_gradient_boosting:
@@ -80,5 +80,5 @@ stages:
     outs:
     - path: metrics/scores.json
       hash: md5
-      md5: 7f3aa39cf8126f74a1b1d3c82ea5170d
-      size: 1008
+      md5: b8f7f5ea83352384de23f80e268f1373
+      size: 1390

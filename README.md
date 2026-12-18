@@ -361,12 +361,12 @@ forest-covertype-mlops/
 │   └── __init__.py
 ├── tests/
 │   ├── test_api.py         # 6 tests
-│   └── conftest.py
+│   
 ├── docs/
 │   ├── images/             # figures du README
-│   └── collect_images.py   # copie les figures générées dans docs/images/
+│   
 ├── data/                   # généré par DVC (raw/, processed/, plots/)
-├── metrics/scores.json     # métriques du pipeline (DVC)
+├── metrics/scores.json     # métriques 
 ├── mlruns/                 # runs et Registry MLflow
 ├── reports/                # rapports de dérive, log des prédictions
 ├── params.yaml             # paramètres et hyperparamètres

@@ -6,25 +6,34 @@
   "best_f1_weighted": 0.8469178740681237,
   "all_models": {
     "logistic_regression": {
-      "run_id": "55daeaeacbec4d8a84ab1c8546240e37",
-      "model_uri": "models:/m-07d8982ba5aa492fa47c81d7dfd3f4cd",
+      "run_id": "0c10cdd8a75a4064be82c446f1ece794",
+      "model_uri": "models:/m-72ead29880d342e18c4910374fc2efe1",
       "accuracy": 0.72015,
       "f1_macro": 0.5370817018616628,
-      "f1_weighted": 0.7103511010165966
+      "f1_weighted": 0.7103511010165966,
+      "train_accuracy": 0.7232,
+      "train_f1_macro": 0.5353798514746281,
+      "train_f1_weighted": 0.7132042354665302
     },
     "random_forest": {
-      "run_id": "2920d1ed0c0043d38ac3047be14000cf",
-      "model_uri": "models:/m-de64823560374bf29d7705e7bf41211b",
+      "run_id": "c41a08c75553452b8d0c8ba3f325f0a4",
+      "model_uri": "models:/m-1ec142b347ce4762ae6fa0d112be4677",
       "accuracy": 0.8591,
       "f1_macro": 0.7675984288566481,
-      "f1_weighted": 0.8554663673012463
+      "f1_weighted": 0.8554663673012463,
+      "train_accuracy": 0.917525,
+      "train_f1_macro": 0.8844543089192636,
+      "train_f1_weighted": 0.915716334099384
     },
     "hist_gradient_boosting": {
-      "run_id": "04fd65251cd64c7f93ed19492043346f",
-      "model_uri": "models:/m-3f279158968345c98ef14dd7f7d885f3",
+      "run_id": "51ef2f81a8dd46e2acf2e1f1d58ff051",
+      "model_uri": "models:/m-2dcb306ccec6437ba83638442e04bf1b",
       "accuracy": 0.84785,
       "f1_macro": 0.7744315036184656,
-      "f1_weighted": 0.8469178740681237
+      "f1_weighted": 0.8469178740681237,
+      "train_accuracy": 0.8784375,
+      "train_f1_macro": 0.8906890331166937,
+      "train_f1_weighted": 0.8781180967771747
     }
   }
 }

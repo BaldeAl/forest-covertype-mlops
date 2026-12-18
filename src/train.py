@@ -80,7 +80,11 @@ def train_and_log(model, name, model_params, data_params, X_train, X_test, y_tra
         y_pred = model.predict(X_test)
         metrics = compute_metrics(y_test, y_pred)
         mlflow.log_metrics(metrics)
-        print("[train]   " + " | ".join(f"{k}={v:.4f}" for k, v in metrics.items()))
+        train_metrics = {f"train_{k}": v for k, v in
+                         compute_metrics(y_train, model.predict(X_train)).items()}
+        mlflow.log_metrics(train_metrics)
+        metrics.update(train_metrics)
+        print("[train]   " + " | ".join(f"{k}={v:.4f}" for k, v in train_metrics.items()))
 
         # Matrice de confusion (normalisée par ligne) en artefact
         fig, ax = plt.subplots(figsize=(7, 6))
